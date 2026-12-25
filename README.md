@@ -1,5 +1,7 @@
 # Calibration along gradient descent in Gaussian tanh random-feature classifiers
 
+Zenodo: [doi:10.5281/zenodo.24150845](https://doi.org/10.5281/zenodo.24150845) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem
 
 - Paper: [T357_Calibration_Along_Gradient_Descent.pdf](T357_Calibration_Along_Gradient_Descent.pdf)
